@@ -19,7 +19,7 @@ An end-to-end Machine Learning web application that analyzes and predicts the im
 ├── Mental_health_model.pkl                         # Trained Machine Learning model
 ├── Student Social Media And Mental Health Impact.csv # Dataset
 ├── main.py                                         # FastAPI server & prediction endpoints
-├── requirement.txt                                 # Python dependencies
+├── requirements.txt                                # Python dependencies
 ├── .gitignore                                      # Git ignore rules
 └── frontend/                                       # Web application interface
     ├── index.html
@@ -50,7 +50,7 @@ source venv/bin/activate
 
 ### 3. Install dependencies
 ```bash
-pip install -r requirement.txt
+pip install -r requirements.txt
 ```
 
 ### 4. Run the FastAPI Backend
